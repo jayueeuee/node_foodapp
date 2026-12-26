@@ -1,0 +1,6 @@
+Delivey person 
+   name  , age , gender , mobile_no ,  dob , address , salary 
+
+hotel 
+   name , service , food_menu [ idel , juse , icecream , pizza , buegur , nudal ][prices] , mobile_no , address , location 
+ 

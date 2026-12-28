@@ -2,6 +2,8 @@ const express = require("express")
 const app = express();
 const db = require("./db")
  
+const dns = require('dns');
+dns.setServers(['8.8.8.8', '1.1.1.1']);
 
 
 
@@ -40,3 +42,6 @@ app.listen(3000 , function(){
     console.log("Server is running on port localhost:3000")
 })      
    
+
+
+

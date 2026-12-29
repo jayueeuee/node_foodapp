@@ -27,12 +27,14 @@
 
 const mongoose = require('mongoose');
 const dns = require('dns');
+require('dotenv').config();
 
 // Fix DNS resolution for MongoDB Atlas
 dns.setServers(['8.8.8.8', '1.1.1.1']);  // Use Google's and Cloudflare's DNS servers
 
 // MongoDB connection URL
-const mongourl = 'mongodb+srv://jayrahane3115:jayrahane3115@cluster0.bvuwhbc.mongodb.net/fooddeliveryapp?retryWrites=true&w=majority';
+//const mongourl = "mongodb://127.0.0.1:27017/foodapp"
+const mongourl = process.env.MONGODB_URL;
 
 // Connect to MongoDB
 mongoose.connect(mongourl, {

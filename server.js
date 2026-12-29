@@ -1,12 +1,11 @@
 const express = require("express")
 const app = express();
 const db = require("./db")
- 
 const dns = require('dns');
+require('dotenv').config();
+
+
 dns.setServers(['8.8.8.8', '1.1.1.1']);
-
-
-
 
 // Middleware to read JSON data
 app.use(express.json());
@@ -37,9 +36,10 @@ const menuRouter = require('./router/menurouter');
 app.use('/menu', menuRouter);  
 
 
-//===============================================================================================
-app.listen(3000 , function(){
-    console.log("Server is running on port localhost:3000")
+//===============================================================================================consy
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, function(){
+    console.log(`Server is running on port localhost:${PORT}`)
 })      
    
 

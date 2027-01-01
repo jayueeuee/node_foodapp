@@ -33,8 +33,8 @@ require('dotenv').config();
 dns.setServers(['8.8.8.8', '1.1.1.1']);  // Use Google's and Cloudflare's DNS servers
 
 // MongoDB connection URL
-//const mongourl = "mongodb://127.0.0.1:27017/foodapp"
-const mongourl = process.env.MONGODB_URL;
+const mongourl = "mongodb://127.0.0.1:27017/foodapp"
+//const mongourl = process.env.MONGODB_URL;
 
 // Connect to MongoDB
 mongoose.connect(mongourl, {
